@@ -1,0 +1,20 @@
+{
+  "success": true,
+  "training_duration": "0:06:13.147577",
+  "simulation": {
+    "final_value": 100000.0,
+    "total_return": 0.0
+  },
+  "evaluation": {
+    "cumulative_return": 0.0,
+    "annualized_return": 0.0,
+    "sharpe_ratio": 0.0,
+    "max_drawdown": 0.0,
+    "cvar_5": 0.0,
+    "cvar_10": 0.0,
+    "volatility": 0.0,
+    "var_5": 0.0,
+    "calmar_ratio": 0.0,
+    "sortino_ratio": 0.0
+  }
+}

@@ -1,0 +1,10 @@
+Clean DRL-LSTM System Results
+===============================
+Date: 2025-08-03 20:36:42
+Test Period: 76 days (0.30 years)
+Total Return: -0.9998 (-99.98%)
+Annualized Return: -1.0000 (-100.00%)
+Sharpe Ratio: -21.4722
+Maximum Drawdown: 0.9998 (99.98%)
+Alpha vs Market: -1.0800 (-108.00%)
+Data: Clean features with zero leakage

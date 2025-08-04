@@ -1,0 +1,48 @@
+
+DRL-LSTM ENSEMBLE TRADING SYSTEM REPORT
+=====================================
+Generated: 2025-08-03 22:39:47
+
+SYSTEM OVERVIEW:
+- Integration of LSTM-GRU price predictions with DRL portfolio optimization
+- Uses FinRL PortfolioOptimizationEnv with EIIE architecture
+- Trained on 25 DOW30 stocks
+- Period: 2020-01-01 to 2024-12-31
+
+CONFIGURATION:
+- Initial Capital: $100,000
+- Commission Fee: 0.250%
+- DRL Episodes: 50
+- LSTM Sequence Length: 20
+- Time Window: 30
+
+PERFORMANCE RESULTS:
+==================
+
+2023 PERIOD:
+- DRL-LSTM Strategy: -39.81% ($60,189)
+- Buy & Hold Benchmark: -7.37% ($92,630)
+- Alpha (Excess Return): -32.44%
+
+2024 PERIOD:
+- DRL-LSTM Strategy: 138.09% ($238,095)
+- Buy & Hold Benchmark: 45.13% ($145,127)
+- Alpha (Excess Return): 92.97%
+
+OVERALL ASSESSMENT:
+- Combined DRL-LSTM Return: 98.28%
+- Combined Buy & Hold Return: 37.76%
+- Overall Alpha: 60.53%
+
+STRATEGY EFFECTIVENESS:
+✅ EXCELLENT: DRL-LSTM strategy significantly outperforms benchmark
+
+TECHNICAL DETAILS:
+- Device: cuda:0
+- Model Architecture: EIIE (Ensemble of Independent Identical Evaluators)
+- Features: OHLC + LSTM Predictions + Confidence Scores
+- Assets: AAPL, MSFT, GOOGL, AMZN, NVDA, JPM, BAC, WFC, GS, MS...
+
+FILES GENERATED:
+- performance_analysis.png: Visual performance comparison
+- drl_lstm_ensemble_report.txt: This comprehensive report
